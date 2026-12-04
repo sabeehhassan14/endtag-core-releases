@@ -1,15 +1,15 @@
 {
   "canary": {
-    "version": "0.4.0-beta.19",
+    "version": "0.4.0-beta.20",
     "date": "2026-12-04",
-    "class": "fix",
-    "package": "https://github.com/sabeehhassan14/endtag-core-releases/releases/download/v0.4.0-beta.19/endtag-core-0.4.0-beta.19.zip",
-    "sha256": "2ca9882bd8ecba7b232ae1effea8ebdd6286038eb34e531f66cfb018d1c3b92b",
-    "signature": "hkjCCX/54yNHhcvbMANC0V0U9yPfuHXnCXCw/THdUG+yEroGarVo7yxMZ45xWf3l/+Ae3dlit5HVitZubl77Dw==",
+    "class": "feature",
+    "package": "https://github.com/sabeehhassan14/endtag-core-releases/releases/download/v0.4.0-beta.20/endtag-core-0.4.0-beta.20.zip",
+    "sha256": "d005a1e2e9785918181c9e74f0ab956cc37b756028560725b51f43e9c800f423",
+    "signature": "HEyeMqi8jblyEADzvK8cSDrH6SERuRIGxJ3n8Pok2/FcwUZmsTlyXQR1v6eMN1/03qO3gQkoBpEEXThUwhhtBw==",
     "tested": "7.1",
     "requires": "6.9",
     "requiresPhp": "8.1",
-    "note": "Share images that social networks show"
+    "note": "Lists page in place"
   },
   "test": {
     "version": "0.1.0-alpha.18",
