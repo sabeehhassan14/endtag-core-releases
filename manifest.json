@@ -1,15 +1,15 @@
 {
   "canary": {
-    "version": "0.4.0-beta.16",
+    "version": "0.4.0-beta.17",
     "date": "2026-12-04",
-    "class": "feature",
-    "package": "https://github.com/sabeehhassan14/endtag-core-releases/releases/download/v0.4.0-beta.16/endtag-core-0.4.0-beta.16.zip",
-    "sha256": "82e08a131d74406aadae868437d2028999809065ee03ce02d3ab417b97879810",
-    "signature": "9u7rzfZ/AO0IFO5GWzM4jPUattPbtXrVPuPHXlduEjC8XPPC5/zxiWNYyL/iAqN6z95jMlpb84Ix8/DsduWqBw==",
+    "class": "fix",
+    "package": "https://github.com/sabeehhassan14/endtag-core-releases/releases/download/v0.4.0-beta.17/endtag-core-0.4.0-beta.17.zip",
+    "sha256": "689a92d08d83fe75706953449871ef8d3475960a6e86486c77cd33f89dc6144a",
+    "signature": "xSvN0NI8RQ66Uc4flY2raRa4TmhFAtvn23JWRwYjOQohxblD+wnsnLBNrU6QsTEtAs3tAoOoR8mPslfLJwZOCg==",
     "tested": "7.1",
     "requires": "6.9",
     "requiresPhp": "8.1",
-    "note": "Pagination data, SEO of categories and tags"
+    "note": "Lists follow posts per page"
   },
   "test": {
     "version": "0.1.0-alpha.18",
